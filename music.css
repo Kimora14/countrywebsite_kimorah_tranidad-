@@ -1,0 +1,22 @@
+nav {
+    background-color: white;
+    height: 50pt;
+    align-items: center;
+}
+.container{
+    display:flex;
+    }
+ #banner div{
+    flex:1;
+}
+a{
+    color: rgb(167, 41, 41);
+    font-size: 40pt;
+    flex:1;
+    text-decoration: none;
+}
+a{
+    font-family:georgia;
+}
+.on{
+}
