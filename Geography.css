@@ -1,5 +1,5 @@
 nav {
-    background-color: white;
+    background-color: black;
     height: 50pt;
     align-items: center;
 }
@@ -10,7 +10,7 @@ nav {
     flex:1;
 }
 a{
-    color:palevioletred;
+    color: rgb(167, 41, 41);
     font-size: 40pt;
     flex:1;
     text-decoration: none;
@@ -19,4 +19,5 @@ a{
     font-family:georgia;
 }
 .on{
+    text-decoration:underline;
 }

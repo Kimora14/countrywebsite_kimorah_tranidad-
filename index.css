@@ -5,18 +5,27 @@ nav {
 }
 .container{
     display:flex;
-    }
+}
  #banner div{
     flex:1;
 }
 a{
-    color:palevioletred;
+    color:black;
     font-size: 40pt;
     flex:1;
     text-decoration: none;
 }
-a{
-    font-family:georgia;
+h1, p{
+    color:whitesmoke;
+    text-shadow: 35px 2px 13px rgba(0,0,0,1.0);
+    font-family: 'ariel';
 }
 .on{
+    text-decoration:underline;
+}
+h1{
+    font-size: 50px;
+}
+p{
+    font-size: 40px;
 }
