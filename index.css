@@ -2,22 +2,31 @@ nav {
     background-color: white;
     height: 50pt;
     align-items: center;
+    border: 1px solid #0e0d0d;   
+    border-radius: 20px;
+    padding: 10pt;
 }
 .container{
-    display:flex;
+    display:flex; 
 }
- #banner div{
+div a{
     flex:1;
 }
 a{
     color:black;
-    font-size: 40pt;
+    font-size: 45pt;
     flex:1;
     text-decoration: none;
+    height: 100px;
+    transition: 1s;
 }
+a:hover {
+  font-size: 40px; 
+}
+
 h1, p{
     color:whitesmoke;
-    text-shadow: 35px 2px 13px rgba(0,0,0,1.0);
+    text-shadow: 20px 4px 13px rgba(0,0,0,1.0);
     font-family: 'ariel';
 }
 .on{
@@ -25,6 +34,7 @@ h1, p{
 }
 h1{
     font-size: 50px;
+    text-align: center;
 }
 p{
     font-size: 40px;
