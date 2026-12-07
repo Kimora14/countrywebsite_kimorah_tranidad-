@@ -1,10 +1,10 @@
 nav {
     background-color: white;
     height: 50pt;
-    align-items: center;
+    text-align: center;    
     border: 1px solid #0e0d0d;   
     border-radius: 20px;
-    padding: 10pt;
+    padding: 1pt;
 }
 .container{
     display:flex; 
@@ -38,10 +38,4 @@ h1{
 }
 p{
     font-size: 40px;
-}
-a{
-    color: rgb(167, 41, 41);
-    font-size: 40pt;
-    flex:1;
-    text-decoration: none;
 }

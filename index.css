@@ -1,16 +1,13 @@
 nav {
     background-color: white;
     height: 50pt;
-    align-items: center;
+    text-align: center;    
     border: 1px solid #0e0d0d;   
     border-radius: 20px;
-    padding: 10pt;
+    padding: 1pt;
 }
 .container{
     display:flex; 
-}
-div a{
-    flex:1;
 }
 a{
     color:black;
@@ -23,9 +20,14 @@ a{
 a:hover {
   font-size: 40px; 
 }
+ul li{
+    font-size: 30px;
+    color: whitesmoke;
+    text-shadow: 20px 4px 13px rgba(0,0,0,1.0);
 
+}
 h1, p{
-    color:whitesmoke;
+    color: white; 
     text-shadow: 20px 4px 13px rgba(0,0,0,1.0);
     font-family: 'ariel';
 }
@@ -38,4 +40,16 @@ h1{
 }
 p{
     font-size: 40px;
+}
+a{
+    color: black;
+    font-size: 40pt;
+    flex:1;
+    text-decoration: none;
+}
+.list{
+    background-color: rgba(0, 0, 0, 0.514); 
+}
+.left{
+  margin-left: auto;
 }
