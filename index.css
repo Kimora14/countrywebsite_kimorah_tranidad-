@@ -50,6 +50,20 @@ a{
 .list{
     background-color: rgba(0, 0, 0, 0.514); 
 }
-.left{
-  margin-left: auto;
+.pics{
+    height: 300pt; width: 300pt;
+  display: block;
+  margin-right: auto;
+}
+.outdivpics{
+    height: 300pt; width: 300pt;
+}
+.row{
+    flex:1;
+    justify-content: center;
+    align-items: center;
+}
+.colum{
+    flex-direction: row;
+    display: flex;
 }
