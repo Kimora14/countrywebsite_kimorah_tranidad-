@@ -39,3 +39,29 @@ h1{
 p{
     font-size: 40px;
 }
+.list{
+    background-color: rgba(0, 0, 0, 0.514); 
+}
+.pics{
+    height: 300pt; width: 300pt;
+  display: block;
+  margin-right: auto;
+}
+.outdivpics{
+    height: 300pt; width: 300pt;
+}
+.row{
+    flex:1;
+    justify-content: center;
+    align-items: center;
+}
+.colum{
+    flex-direction: row;
+    display: flex;
+}
+ul li{
+    font-size: 30px;
+    color: whitesmoke;
+    text-shadow: 20px 4px 13px rgba(0,0,0,1.0);
+
+}
