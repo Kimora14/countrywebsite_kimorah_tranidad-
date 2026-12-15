@@ -24,7 +24,7 @@ a:hover {
   font-size: 40px; 
 }
 
-h1, p{
+h1, p,.p{
     color:whitesmoke;
     text-shadow: 20px 4px 13px rgba(0,0,0,1.0);
     font-family: 'ariel';
